@@ -1,7 +1,11 @@
-__pycache__
-nasa_srtm
+#Files
 *Iligan City_*
+*_ign.py
+*.pkl
+
+# FOLDERS
 revise
 temp
-config
-*_ign.py
+nasa_srtm
+__pycache__
+/configs
