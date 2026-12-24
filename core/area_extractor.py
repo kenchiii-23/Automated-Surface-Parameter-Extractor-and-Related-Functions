@@ -11,8 +11,8 @@ import os
 
 def  main():
     # --- 1. Load shapefile and define raster bounds ---
-    base = r"C:\Users\KennethBaluyos (EPA)\Documents\04 - Manifesting RSTF\Projects\Project Reworked"
-    shpPath = rf"{base}\data\raw\dependencies\NAMRIA_RiverNetwork\phl_rivl_250k_NAMRIA.shp"
+    base = os.getcwd()
+    shpPath = rf"{base}\data\raw\dependencies\river_network\phl_rivl_250k_NAMRIA.shp"
 
     cutShpFromCity(shpPath, "Iligan City", "Rivers")
 
@@ -322,4 +322,3 @@ def readHeaderBounds(path):
 
     return box(xmin, ymin, xmax, ymax)
 
-main()
