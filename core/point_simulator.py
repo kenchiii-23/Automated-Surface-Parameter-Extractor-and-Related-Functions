@@ -110,8 +110,8 @@ def simulate_landslides(
         for xi, yi in zip(xs, ys):
             col, row = ~transform * (xi, yi)  # we take the ~ of since we're reversing instructions (xy to row col)
             # round to nearest int
-            r = int(np.floor(row + 0.5))
-            c = int(np.floor(col + 0.5))
+            r = int(np.floor(row))
+            c = int(np.floor(col))
             rows_out.append(r)
             cols_out.append(c)
         return np.array(rows_out), np.array(cols_out)

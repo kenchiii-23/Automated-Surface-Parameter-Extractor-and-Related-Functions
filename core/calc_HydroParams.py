@@ -3,6 +3,10 @@ from pysheds.grid import Grid
 from pysheds.sview import Raster, ViewFinder
 from affine import Affine
 from pyproj import CRS
+import numpy as np
+
+if not hasattr(np, "in1d"):
+    np.in1d = np.isin   
 
 def calculateHydroParams(data, profile, slope, cellsize):
     # Reads DEM Profile
